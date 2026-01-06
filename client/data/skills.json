@@ -1,0 +1,17 @@
+[
+    {
+        "name": "HTML Basics",
+        "category": "Web",
+        "description": "Learn website structure"
+    },
+    {
+        "name": "CSS Flexbox",
+        "category": "Design",
+        "description": "Responsive layouts"
+    },
+    {
+        "name": "JavaScript",
+        "category": "Programming",
+        "description": "Client-side logic"
+    }
+]

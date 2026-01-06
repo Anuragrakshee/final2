@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | SkillConnect</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>SkillConnect</h1>
+    <p>Login to your account</p>
+</header>
+
+<nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="register.html">Register</a>
+</nav>
+
+<main class="form-container">
+    <form id="loginForm" class="form-card">
+        <h2>Login</h2>
+
+        <!-- Email -->
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <!-- Password -->
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <button type="submit">Login</button>
+    </form>
+</main>
+
+
+<script>
+/* Handle login form submission */
+document.getElementById("loginForm").addEventListener("submit", function(e) {
+
+    e.preventDefault(); 
+    // Stops page reload when form is submitted
+
+    const email = document.getElementById("email").value;
+    // Gets email entered by user
+
+    const password = document.getElementById("password").value;
+    // Gets password entered by user
+
+    if (!email || !password) {
+        alert("All fields are required");
+        // Shows error if any field is empty
+        return;
+    }
+
+    // Backend authentication will be added later
+    alert("Login successful (frontend only)");
+
+    window.location.href = "profile.html";
+    // Redirects user to profile page
+});
+</script>
+
+
+</body>
+</html>
